@@ -1,5 +1,7 @@
 <script setup lang="ts"></script>
 
-<template><div>hello world</div></template>
+<template>
+  <el-button type="primary">Primary</el-button>
+</template>
 
 <style scoped></style>
