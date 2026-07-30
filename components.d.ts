@@ -11,7 +11,12 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    ChinaMap: typeof import('./src/components/home/map/ChinaMap.vue')['default']
     ElButton: typeof import('element-plus/es')['ElButton']
+    HomeHeader: typeof import('./src/components/home/HomeHeader.vue')['default']
+    HotCity: typeof import('./src/components/home/HotCity.vue')['default']
+    Map: typeof import('./src/components/home/map.vue')['default']
+    RegionList: typeof import('./src/components/home/RegionList.vue')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
   }
